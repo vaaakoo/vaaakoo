@@ -1,125 +1,23 @@
-<div>
-  <h1 >
-    👋 Hi, I'm Vako Janikashvili
-    <img align="right" src="https://komarev.com/ghpvc/?username=vaaakoo&color=blueviolet&style=for-the-badge"/>
-  </h1>
-</div>
-<br/>
+# Vako Janikashvili
 
-<h3 align="center">Backend .NET Developer</h3>
+.NET backend developer focused on distributed APIs, event-driven systems, and observability.
 
-<p align="center">
-  Backend engineer focused on building scalable, reliable systems with clean architecture and high performance.
-</p>
+## Featured projects
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&color=00F7FF&center=true&vCenter=true&width=600&lines=.NET+Backend+Developer;Microservices+%7C+Clean+Architecture;High+Performance+Systems" />
-</p>
+| Project | What it demonstrates |
+| --- | --- |
+| [FinFlow](https://github.com/vaaakoo/FinFlow) | A digital banking simulation for GEL, with payments, transfers, audit trails, and RabbitMQ event delivery. |
+| [RiskGatewayPlatform](https://github.com/vaaakoo/RiskGatewayPlatform) | A .NET 10 API gateway and three services, with YARP routing, JWT validation, and scope-based authorization. |
+| [NexusCore](https://github.com/vaaakoo/NexusCore) | A reusable ASP.NET Core library for validation, structured logging, OpenTelemetry, and HTTP resilience. |
 
-<p align="center">
-  <img src="./dist/data-flow.svg" alt="Microservices Data Flow Animation">
-</p>
+## Technologies
+
+C#, .NET, ASP.NET Core, EF Core, PostgreSQL, SQL Server, RabbitMQ, Docker, OpenTelemetry, and Angular.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/vakojanikashvili) · [Email](mailto:vjanikashvili@gmail.com)
 
 <p align="center">
-  <img src="./dist/terminal.svg" alt="Terminal Animation" width="80%">
+  <img src="./dist/data-flow.svg" alt="Microservices data flow animation">
 </p>
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" width="80%">
-</p>
-
-## 🛠️ Tech Stack
-
-### 🤖 AI Development Tools
-<p>
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cursor%20IDE-191919?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-</p>
-
----
-
-### ⚙️ Backend & Architecture
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blazor/blazor-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40"/>
-</p>
-
----
-
-### 🗄️ Databases, DevOps & Monitoring
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="40"/>
-  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white" height="30"/>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white" height="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
-</p>
-
----
-
-### 🌐 Frontend & Tools
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40"/>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vaaakoo&theme=dark" height="160"/>
-</p>
-
----
-
-## 📫 Contact
-
-<p align="center">
-  <a href="mailto:vjanikashvili@gmail.com">
-    <img src="https://img.shields.io/badge/Email-vjanikashvili@gmail.com-red?style=for-the-badge&logo=gmail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vakojanikashvili">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=Initializing+backend+system...;Loading+.NET+microservices...;System+ready+✔" />
-</p>
-
----
-
-<pre>
-██████╗  █████╗  ██████╗██╗  ██╗███████╗███╗   ██╗██████╗ 
-██╔══██╗██╔══██╗██╔════╝██║ ██╔╝██╔════╝████╗  ██║██╔══██╗
-██████╔╝███████║██║     █████╔╝ █████╗  ██╔██╗ ██║██║  ██║
-██╔══██╗██╔══██║██║     ██╔═██╗ ██╔══╝  ██║╚██╗██║██║  ██║
-██████╔╝██║  ██║╚██████╗██║  ██╗███████╗██║ ╚████║██████╔╝
-
-██████╗ ███████╗██╗   ██╗███████╗██╗      ██████╗ ██████╗ ███████╗██████╗ 
-██╔══██╗██╔════╝██║   ██║██╔════╝██║     ██╔═══██╗██╔══██╗██╔════╝██╔══██╗
-██║  ██║█████╗  ██║   ██║█████╗  ██║     ██║   ██║██████╔╝█████╗  ██████╔╝
-██║  ██║██╔══╝  ╚██╗ ██╔╝██╔══╝  ██║     ██║   ██║██╔═══╝ ██╔══╝  ██╔══██╗
-██████╔╝███████╗ ╚████╔╝ ███████╗███████╗╚██████╔╝██║     ███████╗██║  ██║
-</pre>
-
-
